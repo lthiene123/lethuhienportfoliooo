@@ -745,7 +745,7 @@ const ProjectDetailView = ({ project, navigate }: ProjectDetailViewProps) => {
           <div className="pt-4 flex justify-center">
             <a
               id="google-drive-link-4"
-              href="https://drive.google.com/drive/folders/1WbLU4qiQum20IOLj56yfT21P29pnDWbh"
+              href="https://drive.google.com/drive/folders/1L7HeYwLrSE8RD1fBoFZ27RJNlGHWTiUh?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-white/10 hover:bg-white/20 border border-white/20 text-white rounded-full px-8 py-4 text-sm font-semibold hover:scale-105 active:scale-95 transition-all flex items-center gap-2 cursor-pointer shadow-lg"
