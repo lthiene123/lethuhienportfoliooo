@@ -1,0 +1,6 @@
+{
+  "name": "Lê Thu Hiền - Portfolio",
+  "description": "Cổng thông tin danh mục học tập của Lê Thu Hiền, sinh viên ngành Kinh Tế Phát Triển.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
