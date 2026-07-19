@@ -519,6 +519,15 @@ const ProjectDetailView = ({ project, navigate }: ProjectDetailViewProps) => {
               <p>5. <strong>Thao tác di chuyển & sao chép:</strong> Thực hành sao chép file <em>GhiChuQuanTrong.txt</em> vào thư mục <em>TaiLieu</em> mới tạo.</p>
               <p>6. <strong>Dọn dẹp & Tối ưu:</strong> Thử nghiệm xóa tệp tin, đưa vào thùng rác hệ thống (Recycle Bin), sau đó phục hồi nguyên trạng bằng lệnh <em>Restore</em>.</p>
             </div>
+
+            <div className="mt-6 w-full h-[400px] overflow-y-auto rounded-xl border border-white/10 bg-black/20 shadow-inner">
+              <iframe
+                src="https://docs.google.com/document/d/1dcbAJxpSF8HLSFFnYXNKyPkZTnaHdbli/preview"
+                title="Tài liệu Bài tập 1"
+                className="w-full h-full border-0 rounded-xl"
+                allow="autoplay"
+              />
+            </div>
           </TiltFrame>
 
           <TiltFrame className="liquid-glass p-6 md:p-8 rounded-2xl border border-white/10 bg-white/[0.01]">
@@ -580,6 +589,15 @@ const ProjectDetailView = ({ project, navigate }: ProjectDetailViewProps) => {
               <p>3. <strong>Lọc và Phân loại:</strong> Sắp xếp 10 nguồn tài liệu phù hợp nhất vào biểu mẫu tổng hợp.</p>
               <p>4. <strong>Đánh giá độ tin cậy:</strong> Chấm điểm chất lượng thông tin theo tiêu chí: Tác giả (Credentials), Cơ quan xuất bản, Phương pháp nghiên cứu thực chứng và Thời gian xuất bản.</p>
               <p>5. <strong>Tổng hợp báo cáo:</strong> Rút ra nhận định khách quan về thực trạng kinh tế tuần hoàn tại Việt Nam dựa trên tài liệu tổng hợp.</p>
+            </div>
+
+            <div className="mt-6 w-full h-[400px] overflow-y-auto rounded-xl border border-white/10 bg-black/20 shadow-inner">
+              <iframe
+                src="https://docs.google.com/document/d/1W5UsZxzgIt6Pa4bY2Zi_RJJDjjGrkbef/preview"
+                title="Tài liệu Bài tập 2"
+                className="w-full h-full border-0 rounded-xl"
+                allow="autoplay"
+              />
             </div>
           </TiltFrame>
 
@@ -659,6 +677,15 @@ const ProjectDetailView = ({ project, navigate }: ProjectDetailViewProps) => {
                 </p>
               </div>
             </div>
+
+            <div className="mt-6 w-full h-[400px] overflow-y-auto rounded-xl border border-white/10 bg-black/20 shadow-inner">
+              <iframe
+                src="https://docs.google.com/document/d/1nY49sPeQ_x4GYOf64jwwTojppA8mt2EG/preview"
+                title="Tài liệu Bài tập 2 - Chương 3"
+                className="w-full h-full border-0 rounded-xl"
+                allow="autoplay"
+              />
+            </div>
           </TiltFrame>
 
           <TiltFrame className="liquid-glass p-6 md:p-8 rounded-2xl border border-white/10 bg-white/[0.01]">
@@ -730,6 +757,15 @@ const ProjectDetailView = ({ project, navigate }: ProjectDetailViewProps) => {
                 <p className="text-white/60 text-xs md:text-sm"><strong>Giải pháp:</strong> Quy định sử dụng chế độ "Suggesting" (Đề xuất) trên Google Docs và phân quyền chỉnh sửa cho từng thành viên.</p>
               </div>
             </div>
+
+            <div className="mt-6 w-full h-[400px] overflow-y-auto rounded-xl border border-white/10 bg-black/20 shadow-inner">
+              <iframe
+                src="https://docs.google.com/document/d/1jTSv-djrQNlZyQ9klkiqWnfH4x8eCfQ-/preview"
+                title="Tài liệu Bài tập 3 - Chương 4"
+                className="w-full h-full border-0 rounded-xl"
+                allow="autoplay"
+              />
+            </div>
           </TiltFrame>
 
           <TiltFrame className="liquid-glass p-6 md:p-8 rounded-2xl border border-white/10 bg-white/[0.01]">
@@ -792,6 +828,15 @@ const ProjectDetailView = ({ project, navigate }: ProjectDetailViewProps) => {
               <p>• <strong>Bước 1: Sáng tác nội dung (Google Gemini):</strong> Lên dàn ý so sánh hương vị nước dùng Phở Hà Nội (thanh trong, thơm hồi quế) với Phở Sài Gòn (ngọt xương, đậm đà kèm rau thơm). Chỉnh sửa giọng văn mộc mạc, đậm chất văn học dựa trên tùy bút Nguyễn Tuân.</p>
               <p>• <strong>Bước 2: Sáng tạo tranh vẽ (DALL-E 3):</strong> Vẽ bức tranh bát phở bò bốc khói nghi ngút trong lòng phố cổ Hà Nội rực rỡ sắc đèn dầu về đêm. Điều chỉnh prompt chi tiết để tránh lỗi vẽ "chanh tây xẻ vàng" thay vì "chanh ta mọng nước".</p>
               <p>• <strong>Bước 3: Thiết kế dàn trang (Canva):</strong> Lựa chọn layout tạp chí cổ điển ấm cúng. Thiết kế các biểu tượng vector nhỏ và xuất bản tệp tin infographic hoàn hảo.</p>
+            </div>
+
+            <div className="mt-6 w-full h-[400px] overflow-y-auto rounded-xl border border-white/10 bg-black/20 shadow-inner">
+              <iframe
+                src="https://docs.google.com/document/d/10BVRwqAk2NDD_pJmeEUFb7WnLBukGBQx/preview"
+                title="Tài liệu Bài tập 2 - Chương 5"
+                className="w-full h-full border-0 rounded-xl"
+                allow="autoplay"
+              />
             </div>
           </TiltFrame>
 
@@ -856,6 +901,15 @@ const ProjectDetailView = ({ project, navigate }: ProjectDetailViewProps) => {
               <p>• <strong>Bước 2: Xây dựng khung thuyết trình:</strong> Lên dự thảo chủ đề: <em>"Chiến lược chuyển đổi xanh và áp dụng mô hình kinh tế tuần hoàn tại doanh nghiệp SME thành phố Hà Nội"</em>.</p>
               <p>• <strong>Bước 3: Hiệu đính số liệu (Fact-checking):</strong> Thực hiện kiểm chứng chéo số liệu Chỉ số xanh cấp tỉnh (PGI) từ nguồn báo cáo chính thức của VCCI năm 2025. Thay thế các lý thuyết vĩ mô chung chung bằng phân tích trường hợp cụ thể của doanh nghiệp địa phương.</p>
               <p>• <strong>Bước 4: Thiết lập bảng khai báo minh bạch:</strong> Thêm phần chú thích rõ ràng ở cuối bài: "Ý tưởng cấu trúc và dàn ý được đề xuất và tối ưu hóa cùng Google Gemini. Số liệu thực tế và phân tích kinh tế do tác giả tự tay thực hiện."</p>
+            </div>
+
+            <div className="mt-6 w-full h-[400px] overflow-y-auto rounded-xl border border-white/10 bg-black/20 shadow-inner">
+              <iframe
+                src="https://docs.google.com/document/d/1l2RQCQ_P8_ut646gSZhavwYsHw4d-ZWe/preview"
+                title="Tài liệu Bài tập 4 - Chương 6"
+                className="w-full h-full border-0 rounded-xl"
+                allow="autoplay"
+              />
             </div>
           </TiltFrame>
 
